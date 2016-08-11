@@ -5,12 +5,12 @@ Welcome to the sdk wiki!
 SUPINFO AppFactory SDK relies on `buildfire.js` which is a framework that allows `javascript` developers to develop on and extent the __[AppFactory Platform](http://www.supinfoappfactory.com)__. JS developers can develop "plugins" using the technology stack they already know.
 
 
-<img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/stack.svg" width="300px" />
+<img src="https://dl.dropboxusercontent.com/s/oxkfz0s3iolxdya/WebTech.png?dl=0" width="300px" />
 
 ##Supported Frameworks
 Developers can import any of their favorite client-side JS __frameworks like, but not limited to:__
 
-<img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/AngularJSEmberJSReact.jpg" width="300px" />
+<img src="https://dl.dropboxusercontent.com/s/d47vbrrfxgy6x2z/JSFrameworks.png?dl=0" width="300px" />
 
 
 ## Topics
@@ -65,6 +65,5 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 * [BuildFire Thumbnail Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component)
 
 ### [Open Source Plugin](https://github.com/search?q=org%3ABuildFire+plugin)
-
 
 
