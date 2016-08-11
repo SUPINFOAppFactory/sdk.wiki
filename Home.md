@@ -2,7 +2,7 @@ Welcome to the sdk wiki!
 
 
 ##What is SUPINFO AppFactory SDK?
-SUPINFO AppFactory SDK relies on `buildfire.js` which is a framework that allows `javascript` developers to develop on and extent the __[BuildFire Mobile App Building Platform](http://www.supinfoappfactory.com)__. JS developers can develop "plugins" using the technology stack they already know.
+SUPINFO AppFactory SDK relies on `buildfire.js` which is a framework that allows `javascript` developers to develop on and extent the __[AppFactory Platform](http://www.supinfoappfactory.com)__. JS developers can develop "plugins" using the technology stack they already know.
 
 
 <img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/stack.svg" width="300px" />
