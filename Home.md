@@ -1,8 +1,8 @@
 Welcome to the sdk wiki!
-![BuildFireJS](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png)
 
-##What is BuildFireJS?
-`buildfire.js` is a framework that allows `javascript` developers to develop on and extent the __[BuildFire Mobile App Building Platform](http://buildfire.com)__. JS developers can develop "plugins" using the technology stack they already know.
+
+##What is SUPINFO AppFactory SDK?
+SUPINFO AppFactory SDK relies on `buildfire.js` which is a framework that allows `javascript` developers to develop on and extent the __[BuildFire Mobile App Building Platform](http://www.supinfoappfactory.com)__. JS developers can develop "plugins" using the technology stack they already know.
 
 
 <img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/stack.svg" width="300px" />
@@ -65,7 +65,6 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 * [BuildFire Thumbnail Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component)
 
 ### [Open Source Plugin](https://github.com/search?q=org%3ABuildFire+plugin)
-
 
 
 
