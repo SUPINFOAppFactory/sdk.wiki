@@ -1,14 +1,14 @@
 # Plugins
 
 
-**FIRST READ** [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
+**FIRST READ** [How to setup your development environment](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-setup-your-development-environment)
 
 * [Video tutorial here](https://www.youtube.com/watch?v=4qh4S-BwLJM&list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I&index=2) 
 
 ***
 
 ### Plugins
-Plugins are **components** that are added to a BuildFire app (http://buildfire.com) to **add additional functionality to the platform.**
+Plugins are **components** that are added to an AppFactory app (http://www.supinfoappfactory.com) to **add additional functionality to the platform.**
 
 Plugins are written in **HTML and JavaScript** with a **few restrictions**:
 * Plugin files must be written within the __required folder structure__, so that the system can identify and import it correctly
@@ -18,7 +18,7 @@ Plugins are written in **HTML and JavaScript** with a **few restrictions**:
 ***
 
 ### Plugin Structure
-![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png?q=9)
+![file system](https://dl.dropboxusercontent.com/s/b24vawzz1jrsz2o/plugin%20structure.png?dl=0)
 
 ***
 
@@ -63,7 +63,7 @@ The **Resources** is the **default images** which will be used for your **widget
 
  * **Note**: This folder is only for default widget icon and default widget image. You can replace those two files if you need to override the default widget image and default icon image. **Don't add any other files in this folder, any dependencies in this folder WILL NOT be carried over to the app.**
 
-![Control Panel](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/Control+Panel.png?v=1)
+![Control Panel](https://dl.dropboxusercontent.com/s/3x284a9g2aoetw0/ControlPanelAppFact.png?dl=0)
 
 #### So where do I put my resources and assets?
 You can place your resources and assets like javascript files, images, css files ...etc in the same folder and the `widget` or `control`. You can also add them into subfolders as you would a web project. One important note is to reference the assets through a **relative path** and not absolute path since they will be moved around. 
