@@ -23,7 +23,7 @@ Here are examples for each action item objects which returned after filling the 
 * linkToWeb
 ```
 title: "build fire",
-url: "https://www.facebook.com/buildfireapps",
+url: "https://www.facebook.com/supinfo/?fref=ts",
 action: "linkToWeb",
 openIn: "_blank" or "_system"
 ```
@@ -39,7 +39,7 @@ action: "linkToApp"
 title: "Send Email",
 subject : "action Item Test"
 body : "We are testing action Item send Email"
-email: "support@buildfire.com",
+email: "supinfoappfactory@supinfo.com",
 action: "sendEmail"
 ```
 
@@ -47,64 +47,42 @@ action: "sendEmail"
 ```
 title: "Send SMS",
 subject : "action Item SMS Example"
-phoneNumber: "+1-541-754-3010",
+phoneNumber: "+xx-xx-xxx-xxxx",
 action: "sendSMS"
 ```
 
 * navigateToAddress
 ```
 title: "Navigate to address title",
-lat: "37.7944988",
-lng: "-122.3947446",
-address :"1 Market Street, San Francisco, CA, United States"
-action: "navigateToAddress"
-```
-
-* navigateToAddress
-```
-title: "Navigate to address title",
-lat: "37.7944988",
-lng: "-122.3947446",
-address :"1 Market Street, San Francisco, CA, United States"
+lat: "50.8166767",
+lng: "4.3715380999999525",
+address :"address ..."
 action: "navigateToAddress"
 ```
 
 * linkToSocialGoogle
 ```
 title: "Link to google",
-url: "https://plus.google.com/+Buildfireapps"
+url: "https://plus.google.com/+supinfo/posts"
 action: "linkToSocialGoogle"
 ```
 
 * linkToSocialInstagram
 ```
 title: "Link to instagram",
-url:"https://instagram.com/google/?hl=en",
+url:"https://www.instagram.com/supinfo/",
 action: "linkToSocialInstagram"
 ```
 
-* linkToSocialLinkedIn
-```
-title: "Link to LinkedIn",
-url:"https://www.linkedin.com/company/buildfire",
-action: "linkToSocialLinkedIn"
-```
-
-* linkToSocialFaceBook
-```
-title: "Link to Facebook",
-url:"https://www.facebook.com/buildfireapps",
-action: "linkToSocialFacebook"
-```
 
 * linkToSocialTwitter
 ```
 title: "Link to Twitter",
-url:"https://twitter.com/buildfire",
+url:"https://twitter.com/supinfo",
 action: "linkToSocialTwitter"
 ```
 
-![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
+![](https://dl.dropboxusercontent.com/s/6efjl4flbz35hai/ActionItemDialg.png?dl=0)
 
 ***
 
