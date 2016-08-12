@@ -13,7 +13,7 @@ From the Control
 `<script src="../../../../scripts/buildfire/services/media/audioPlayer.js"></script>`
 
 ### Example
-https://github.com/SUPINFOAppFactory/simpleBuildFireJSExamples/tree/master/exampleAudioPlayer
+https://github.com/SUPINFOAppFactory/simpleAppFactoryJSExamples/tree/master/exampleAudioPlayer
 
 ### Constructor
 none. The audio player is a singleton
