@@ -13,7 +13,7 @@ While the service structure is very similar to a Widget. One main distinction ot
 * Really any process you want to stay alive as long as the app is. *
 
 ## How to setup a Service
-An example is setup [here](https://github.com/BuildFire/sdk/tree/master/plugins/examplePluginWithService) but its pretty simple.
+An example is setup [here](https://github.com/SUPINFOAppFactory/simpleAppFactoryJSExamples/tree/master/examplePluginWithService) but its pretty simple.
 
 1. Add `service.html` to your widget folder. You can call it anything else as long as you reference the correct file in the next step
 2. Add `service` property to the `widget` object in the `plugin.json`
