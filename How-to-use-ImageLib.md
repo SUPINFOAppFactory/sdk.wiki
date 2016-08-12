@@ -178,7 +178,7 @@ buildfire.imageLib.local.cropImage('[imageurl]', {width:400}, function(err,imgUr
 ####EXAMPLE
 There is an example of how to use local images in the SDK repository:
 ```
-https://github.com/SUPINFOAppFactory/simpleBuildFireJSExamples/blob/master/exampleOfflineImage/widget/index.html
+https://github.com/SUPINFOAppFactory/simpleAppFactoryJSExamples/blob/master/exampleOfflineImage/widget/index.html
 ```
 ### Note:
 Because the framework may adjust the width and height of the image based on pixel density it is always a good idea to constrain your image size with CSS and do not rely on the image size fitting perfectly
