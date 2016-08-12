@@ -57,7 +57,7 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 
 **Image 1**
 
-![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/imageLibExamplePlugin.png)
+![](https://dl.dropboxusercontent.com/s/2hwlped3q07ul8g/imageLibPlugin.png?dl=0)
 
 ***
 	
@@ -65,7 +65,7 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
  
 **Image 2**
 
-![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/imageLibPopup.png)
+![](https://dl.dropboxusercontent.com/s/e5fnatmpwkduq1x/imageLibPopup.png?dl=0)
 
 
 ***
