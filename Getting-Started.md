@@ -1,6 +1,6 @@
 #Getting Started with `buildfire.js`
 
-<img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/badge.png" width="200px;" />
+
 
 * Step 1: [Setup Your Development Environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment) 
 * Step 2: [Create Your First Plugin](https://github.com/BuildFire/sdk/wiki/How-to-create-a-Plugin) 
