@@ -8,7 +8,7 @@ note: While HTML5 allows you to request the users location it will ask for addit
 
 Running Example:
 ```
-https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleGPSTracker/widget/index.html
+https://github.com/SUPINFOAppFactory/simpleAppFactoryJSExamples/blob/master/exampleGPSTracker/widget/index.html
 ```
 
 ##`getCurrentPosition `
