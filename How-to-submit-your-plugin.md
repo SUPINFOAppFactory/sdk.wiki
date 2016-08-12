@@ -1,26 +1,13 @@
 This article goes through the **steps for submitting a plugin** that you have created and getting it distributed widely.
 
-#### Steps :
-1. You have to register to our **Developer Portal**. 
+#### Steps 
 
-2. When you login you will gain a **Development App ID** for testing your submitted plugins. 
-
-3. Go to the **Plugin Manager**.
-
-4. Click on **Upload plugin** and it will take you to **Upload Plugin** page.
-
-5. Click on **Upload button** and choose your plugin.zip file.
-
-6. Once uploaded, you will see your submitted plugin in your **Plugin Manager**.
+1. Once your plugin is ready to be integrated to your app. You only need to zip the folder and send it to us to the following address: appfactoryplugins@supinfo.com
+2. You will receive a License key with which you can install your plugin and use it inside your app.
 
 ***
 
-#### Plugin Manager
-![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/PluginManager1.png)
-
-***
-
-#### Potential errors while submitting plugins :
+#### Following errors may occured while validating your plugins. In order to avoid that, please make sure to respect the plugin structure requirement.
 
 
 **1-Incorrect zip file structure**
@@ -30,7 +17,7 @@ _Reason_
 
 _Example_ for the correct folder structure and files :
 
-![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png?q=9) 
+![file system](https://dl.dropboxusercontent.com/s/b24vawzz1jrsz2o/plugin%20structure.png?dl=0) 
 
 
 **2-Missing control folder**
