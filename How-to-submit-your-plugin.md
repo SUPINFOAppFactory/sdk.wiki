@@ -3,7 +3,7 @@ This article goes through the **steps for submitting a plugin** that you have cr
 #### Steps 
 
 1. Once your plugin is ready to be integrated to your app. You only need to zip the folder and send it to us to the following address: appfactoryplugins@supinfo.com
-2. You will receive a License key with which you can install your plugin and use it inside your app.
+2. You will receive a License key with which you can install your plugin and make use of it.
 
 ***
 
@@ -147,10 +147,10 @@ _Reason_
 #### Here is a full example for `plugin.json` file: 
 ```
 {
-  "author":"Daniel Hindi"
+  "author":"your name"
   ,"pluginName":"Example Plugin"
   ,"pluginDescription":"This is a simple test plugin"
-  ,"supportEmail":"support@buildfire.com"
+  ,"supportEmail":"your email"
   ,"control":{
     "content":{
       "enabled":true
