@@ -7,7 +7,7 @@ This article goes through the **steps for submitting a plugin** that you have cr
 
 ***
 
-#### Following errors may occured while validating your plugins. In order to avoid that, please make sure to respect the plugin structure requirement.
+#### Following errors may occur while validating your plugins. In order to avoid that, please make sure to respect the plugin structure requirement.
 
 
 **1-Incorrect zip file structure**
