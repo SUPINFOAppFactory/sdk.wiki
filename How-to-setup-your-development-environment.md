@@ -4,7 +4,7 @@
 ***
 
 # Steps
-1. To get started, **download the AppFactory SDK**, click [here for the zip](https://github.com/SUPINFOAppFactory/sdk.git)
+1. To get started, **download the AppFactory SDK**, click [here for the zip](https://github.com/SUPINFOAppFactory/sdk/archive/master.zip)
 3. **Unzip the SDK** in your development folder on your dev machine
 
 Now you can begin developing your plugin in **plugins/myPlugin**.
