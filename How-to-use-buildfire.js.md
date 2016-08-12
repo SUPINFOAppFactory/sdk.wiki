@@ -1,5 +1,5 @@
 # `buildfire.js`
-`buildfire.js` is an **open source framework** provided to plugin developers to allow their plugin to have **access and integrate with the our SUPINFO AppFactory platform.**
+`buildfire.js` is an **open source framework** provided to plugin developers to allow their plugin to have **access and integrate with our SUPINFO AppFactory platform.**
 
 Both the **control and widget** sections of a plugin **need to import `buildfire.js`**
 
