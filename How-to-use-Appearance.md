@@ -4,7 +4,7 @@ Use this property to modify the appearance of the plugin and sometimes the surro
 ### `buildfire.appearance.setHeaderVisibility(value)`
 
 Use this to hide and show the Header in the Control Panel - Control section. Use this in your control content, 
-![Header](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/header.png)
+![Header](https://dl.dropboxusercontent.com/s/nz8frkt96a2uquu/appearanceHeader.png?dl=0)
 
 *arguments*
 * `value` (bool) 'true'/'false'
