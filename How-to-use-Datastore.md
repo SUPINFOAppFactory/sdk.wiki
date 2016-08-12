@@ -60,7 +60,7 @@ this method calls the datastore to update **all** plugin data objects that have 
 
 *example*
 ```
-buildfire.datastore.save({name:"Daniel Hindi", tel:"555-555-5555"}, 'contactInfo',function(err,data){
+buildfire.datastore.save({name:"your name", tel:"555-555-5555"}, 'contactInfo',function(err,data){
     if(err)
         alert('there was a problem saving your data');
     else
@@ -126,7 +126,7 @@ this method calls the datastore to **update** the data object that matches that 
 * `id` : is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
 * `obj`: can be one of two options 
     1. The JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
-    2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the datastore to influence certain properties only
+    2. A command object meant to pass [update operators](https://github.com/SUPINFOAppFactory/sdk/wiki/Data-Modifying-Operators) to the datastore to influence certain properties only
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
@@ -197,7 +197,7 @@ this method calls the datastore to **search** through objects that matches that 
 #### Search `Options`
 
 
-* `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/BuildFire/sdk/wiki/Search-Operators) 
+* `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/SUPINFOAppFactory/sdk/wiki/Search-Operators) 
 * `sort` : is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
 * `fields` : is a JSON Array and its optional and should contain the fields name that you'd like to return it back , if this option not provided the saved data with all its fields will return.
 
