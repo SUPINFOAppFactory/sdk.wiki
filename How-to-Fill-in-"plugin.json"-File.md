@@ -30,7 +30,7 @@ This file is meant to configure the related preferences for your plugin.
 
    _example_ : 
 
-   ` "supportEmail":"support@buildfire.com" `
+   ` "supportEmail":"your email" `
 
 * `control` (**required**) : this element will be used to enable/disable the plugin major components which is   **Control, Design, Settings**
 
@@ -89,7 +89,7 @@ This file is meant to configure the related preferences for your plugin.
 	  "author":"Harry Poter"
 	  ,"pluginName":"Event Calendar "
 	  ,"pluginDescription":"This is a simple Event Calendar"
-	  ,"supportEmail":"support@buildfire.com"
+	  ,"supportEmail":"your email"
 	  ,"control":{
 		"content":{
 		  "enabled":true
