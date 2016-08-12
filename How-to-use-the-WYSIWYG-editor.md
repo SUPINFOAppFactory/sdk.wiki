@@ -3,7 +3,7 @@ The **WYSIWYG** ("What You See Is What You Get") editor allows users to **add ri
 BuildFire provides **direct access** to the [TinyMCE](http://www.tinymce.com/) WYSIWYG editor library which you can use as follows:
 
 >
-In these examples you can use the BuildFire datastore to persist the content and load it in the widget as explained in [How to use the Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore).
+In these examples you can use the BuildFire datastore to persist the content and load it in the widget as explained in [How to use the Datastore](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-use-Datastore).
 
 ***
 
@@ -82,6 +82,5 @@ For more advanced usage please refer to [TinyMCE](http://www.tinymce.com/).
 
 In widgets `widget\index.html` make sure you call `buildfire.navigation.makeSafeLinks` after assigning the data to your inner html for forcing the external links in your data to open up using the `InAppBrowser` , **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** : 
 
-For more advanced details please refer to [How to use Navigation (buildfire.navigation.makeSafeLinks)](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation#buildfirenavigationmakesafelinks-functionelement).
+For more advanced details please refer to [How to use Navigation (buildfire.navigation.makeSafeLinks)](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-use-Navigation#buildfirenavigationmakesafelinks-functionelement).
  
-
