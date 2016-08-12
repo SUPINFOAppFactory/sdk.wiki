@@ -22,7 +22,7 @@ Here are examples for each action item objects which returned after filling the 
 
 * linkToWeb
 ```
-title: "build fire",
+title: "AppFactory",
 url: "https://www.facebook.com/supinfo/?fref=ts",
 action: "linkToWeb",
 openIn: "_blank" or "_system"
