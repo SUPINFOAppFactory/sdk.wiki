@@ -17,7 +17,7 @@ Used on the Widget side communicate with paired bluetooth devices
 add `bluetooth` in your `feature` array ` "features" : ["bluetooth"] `
 
 ### Example
-https://github.com/BuildFire/bluetoothExamplePlugin
+https://github.com/SUPINFOAppFactory/bluetoothExamplePlugin
 
 ### Constructor
 none. `ble` is a singleton
