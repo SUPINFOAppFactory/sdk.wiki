@@ -1,7 +1,7 @@
 The following modifiers are available for use in update operations; e.g. in `buildfire.datastore.update()` and `buildfire.datastore.save()`
 
 # Update Operators
-* `$inc`	Increments the value of the field by the specified amount. [read more](https://github.com/BuildFire/sdk/wiki/Update-Operators:-$inc)
+* `$inc`	Increments the value of the field by the specified amount. [read more](https://github.com/SUPINFOAppFactory/sdk/wiki/Update-Operators:-$inc)
 * `$mul`	Multiplies the value of the field by the specified amount.
 * `$rename`	Renames a field.
 * `$setOnInsert`	Sets the value of a field if an update results in an insert of a document. Has no effect on update operations that modify existing documents.
