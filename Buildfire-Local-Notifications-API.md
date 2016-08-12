@@ -5,7 +5,7 @@ Note: For existing apps, a hard build is required to add this functionality.
 
 Running Example:
 ```
-https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleLocalNotifications/widget/index.html
+https://github.com/SUPINFOAppFactory/simpleAppFactoryJSExamples/blob/master/exampleLocalNotifications/widget/index.html
 ```
 
 #### Methods
