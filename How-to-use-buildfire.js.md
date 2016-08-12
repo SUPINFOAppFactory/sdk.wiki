@@ -1,5 +1,5 @@
 # `buildfire.js`
-`buildfire.js` is an **open source framework** provided to plugin developers to allow their plugin to have **access and integrate with the BuildFire platform.**
+`buildfire.js` is an **open source framework** provided to plugin developers to allow their plugin to have **access and integrate with the our SUPINFO AppFactory platform.**
 
 Both the **control and widget** sections of a plugin **need to import `buildfire.js`**
 
@@ -26,6 +26,6 @@ When referencing `buildfire.js`, make sure you do so with a **relative path** be
 ##Out of the box
 Just by referencing the file, you will be exposed to the **`buildfire` singleton object**. Just like JQuery exposes `$` or Angular exposes `angular`, BuildFire exposes `buildfire`
 
-Automatically **additional CSS files are added** to your document. [Bootstrap](http://getbootstrap.com) and environment specific CSS are added into your *control* and *widget* pages. (see [BuildFire-Style-Guide](https://github.com/BuildFire/sdk/wiki/BuildFire-Style-Guide) for additional CSS helpers)
+Automatically **additional CSS files are added** to your document. [Bootstrap](http://getbootstrap.com) and environment specific CSS are added into your *control* and *widget* pages. (see [BuildFire-Style-Guide](https://github.com/SUPINFOAppFactory/sdk/wiki/BuildFire-Style-Helper-Documentation) for additional CSS helpers)
 
 ## [see Home page for detail references on all the properties and methods of the BuildFire SDK]()
