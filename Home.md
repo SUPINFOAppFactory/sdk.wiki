@@ -14,7 +14,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 
 
 ## Topics
-### <a href="https://www.youtube.com/playlist?list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I" target="_blank">Tutorials</a>
+### <a href="" target="_blank">Tutorials</a>
 ### [Getting Started](https://github.com/SUPINFOAppFactory/sdk/wiki/Getting-Started)
 * [How to setup your dev environment](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-setup-your-development-environment)
 * [How to create a Plugin](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-create-a-Plugin)
@@ -65,4 +65,3 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 * [BuildFire Thumbnail Component](https://github.com/SUPINFOAppFactory/sdk/wiki/BuildFire-Thumbnail-Component)
 
 ### [Open Source Plugin](https://github.com/search?q=org%3ASUPINFOAppFactory+plugin)
-
