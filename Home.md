@@ -14,7 +14,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 
 
 ## Topics
-### <a href="" target="_blank">Tutorials</a>
+### <a href="https://www.youtube.com/playlist?list=PLwtaFxpz5rWw_FQWZRGsBuP117_kGaGuw" target="_blank">Tutorials</a>
 ### [Getting Started](https://github.com/SUPINFOAppFactory/sdk/wiki/Getting-Started)
 * [How to setup your dev environment](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-setup-your-development-environment)
 * [How to create a Plugin](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-create-a-Plugin)
