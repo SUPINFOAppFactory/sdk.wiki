@@ -70,4 +70,4 @@ You can place your resources and assets like javascript files, images, css files
 
 **Note:** you cannot share resources between the `control` and `widget` since they will live in to different environments and will be separated outside of the Control Panel
 
-## Watch [How to create a plugin tutorial](https://youtu.be/ex3bpoQ5ySY)
+## Watch [How to create a plugin tutorial](https://www.youtube.com/watch?v=lrMGlEA9ynM&list=PLwtaFxpz5rWw_FQWZRGsBuP117_kGaGuw&index=1)
