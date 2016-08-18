@@ -3,7 +3,7 @@
 
 **FIRST READ** [How to setup your development environment](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-setup-your-development-environment)
 
-* [Video tutorial here](https://www.youtube.com/watch?v=4qh4S-BwLJM&list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I&index=2) 
+* [Video tutorial here](https://www.youtube.com/watch?v=lrMGlEA9ynM&list=PLwtaFxpz5rWw_FQWZRGsBuP117_kGaGuw&index=1) 
 
 ***
 
