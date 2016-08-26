@@ -12,4 +12,4 @@
 Now you can begin developing your plugin in **plugins/myPlugin**.
 
 
-**Click here for to learn how to** [create your first plugin](https://github.com/SUPINFOAppFactory/sdk/wiki/How-to-create-a-Plugin)
+**Click here for to learn how to** [create your first plugin](https://www.youtube.com/watch?v=eECa-B5ffvY&list=PLwtaFxpz5rWw_FQWZRGsBuP117_kGaGuw&index=2)
