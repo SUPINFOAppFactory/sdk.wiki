@@ -1,4 +1,4 @@
-#Getting Started with `buildfire.js`
+#Getting Started with SUPINFO AppFactory
 
 
 
